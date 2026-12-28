@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wua-bechauf.de/sitemap.xml
