@@ -3,9 +3,9 @@
 ## Etwas ändern
 
 1. `einstellungen.json` mit dem Editor öffnen und ändern.
-2. `Webseite erstellen.cmd` doppelklicken.
+2. Webseite neu erstellen: `python Quellcode/erstellen.py`
 3. Ergebnis ansehen: `Zum Hochladen/index.html` doppelklicken.
-4. `Webseite hochladen.cmd` doppelklicken. Nach ein bis zwei Minuten ist die Änderung online.
+4. Änderungen committen und auf `master` pushen. Nach ein bis zwei Minuten ist die Änderung online.
 
 Das Repository auf GitHub ist öffentlich. In diesen Ordner gehört daher nichts Vertrauliches. E-Mail-Adressen in `einstellungen.json` bitte mit ` (at) ` statt @ schreiben, die Webseite setzt das richtige Zeichen ein.
 
