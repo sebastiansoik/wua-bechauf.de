@@ -1,0 +1,26 @@
+{
+  "domain": "https://wua-bechauf.de",
+
+  "module": {
+    "produkte": true
+  },
+
+  "firma": {
+    "name": "W. u. A. Bechauf",
+    "inhaber": "Sebastian Soik",
+    "strasse": "Eisfelder Str. 51",
+    "plz": "96465",
+    "ort": "Neustadt bei Coburg",
+    "telefon": "09568 5939",
+    "email": "martina_soik (at) yahoo.de",
+    "ust_id": ""
+  },
+
+  "ansprechpartner": {
+    "name": "Martina Soik",
+    "telefon": "09568 5939",
+    "email": "martina_soik (at) yahoo.de"
+  },
+
+  "hoster": "GitHub Pages"
+}
