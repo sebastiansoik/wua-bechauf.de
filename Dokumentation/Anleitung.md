@@ -35,13 +35,14 @@ Eine einzelne Warengruppe blenden Sie in `Quellcode/inhalt/produkte.json` mit `"
 
 Die Seite liegt bei GitHub Pages: https://github.com/sebastiansoik/wua-bechauf.de. Bei jedem Hochladen baut GitHub sie neu (`.github/workflows/deploy.yml`) und legt das Ergebnis im Zweig `gh-pages` ab.
 
-Domain wua-bechauf.de verbinden, sobald sie registriert ist:
+Die Domain wua-bechauf.de liegt bei IONOS und zeigt per DNS direkt auf GitHub:
 
-1. Beim Domain-Anbieter eintragen: für `wua-bechauf.de` vier A-Einträge auf 185.199.108.153, 185.199.109.153, 185.199.110.153 und 185.199.111.153, für `www` einen CNAME auf `sebastiansoik.github.io`.
-2. In `.github/workflows/deploy.yml` das `#` vor `cname:` entfernen und hochladen.
-3. Auf GitHub unter Settings, Pages „Enforce HTTPS“ einschalten.
+- `wua-bechauf.de`: vier A-Einträge (185.199.108.153 bis 185.199.111.153) und vier AAAA-Einträge (2606:50c0:8000::153 bis 2606:50c0:8003::153)
+- `www`: CNAME auf `sebastiansoik.github.io`
 
-Die Reihenfolge einhalten: Mit `cname`, aber ohne Domain ist die Seite nicht erreichbar.
+Die Einträge für Mail (MX, SPF, DKIM, DMARC) gehören zu IONOS und bleiben unverändert. In IONOS keine Weiterleitung für die Domain einrichten, sie würde diese Einträge ersetzen.
+
+Die Dateien `google….html` und die `.txt` mit dem langen Namen in `Quellcode/statisch` bestätigen die Seite bei Google und Bing. Nicht löschen.
 
 ## Noch zu prüfen
 
